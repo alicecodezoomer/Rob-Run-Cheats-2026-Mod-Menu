@@ -153,7 +153,7 @@
 | Parameter | Status |
 |:---|:---|
 | Anti-Cheat Bypass | Verified |
-| Last Tested | 27.11 |
+| Last Tested | 01.12 |
 
 ---
 
