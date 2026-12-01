@@ -25,7 +25,7 @@
 
 ## 01 — Overview
 
-> Windows runtime cheat for ROB RUN on PC
+> The latest version of Rob Run Mod menu with the largest quantity of features
 
 ---
 
