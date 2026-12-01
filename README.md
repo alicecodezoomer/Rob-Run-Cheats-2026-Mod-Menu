@@ -165,7 +165,7 @@ Click the **DOWNLOAD** button at the top of this page and follow the Installatio
 
 ### `[Q02]` Is anti-cheat compatibility guaranteed?
 
-As of November 27, the cheat works and is not detected by the anti-cheat Bypass.
+As of December 1, the cheat works and is not detected by the anti-cheat Bypass.
 
 ---
 
