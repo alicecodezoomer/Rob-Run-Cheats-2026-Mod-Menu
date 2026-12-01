@@ -98,7 +98,6 @@
 | Disable Visual Distortion |
 | Instant Server Switch |
 
-*Functionality has not been independently verified.*
 
 ---
 
